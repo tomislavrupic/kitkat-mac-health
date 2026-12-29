@@ -1,7 +1,7 @@
 # KITKAT Mac Health Landing Page
 
-A responsive PIX-7 product page for KITKAT Mac Health 0.7.0, including the
-native screen-and-system-audio recorder, live Codex/system usage, reviewed
+A responsive PIX-7 product page for KITKAT Mac Health 0.7.1, including the
+native screen-and-system-audio recorder, menu-only Codex checks, reviewed
 Sirius connection proposals, local memory workspaces, and optional encrypted
 local-first sync between Macs. The current app icon and social-preview
 image are included under `public/`; versioned installers and checksums are

@@ -11,7 +11,7 @@ const creativeApps = [
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const assetPath = (path: string) => `${basePath}${path}`;
-const version = "0.7.0";
+const version = "0.7.1";
 const releaseRoot = `https://github.com/tomislavrupic/kitkat-mac-health/releases/download/v${version}`;
 const downloadURL = `${releaseRoot}/KITKAT-Mac-Health-${version}.dmg`;
 const checksumURL = `${releaseRoot}/KITKAT-Mac-Health-${version}.dmg.sha256`;
@@ -78,9 +78,9 @@ export default function Home() {
             <span>UNDER CONTROL.</span>
           </h1>
           <p className="hero-lede reveal reveal-3">
-            KITKAT watches CPU, RAM, storage, and Codex usage, maps disk space on demand, records desktop sessions with system audio,
-            and keeps selected creative memory connected without touching source files. Sirius can propose
-            useful links across projects and drives; nothing becomes canonical until you approve it.
+            KITKAT monitors CPU, RAM, temperature and disk space from your menu bar.
+            Open it to check Codex usage, map a drive or record your screen with system audio.
+            Close it and Codex checks stop.
           </p>
           <div className="hero-actions reveal reveal-4">
             <a className="button button--primary" href={downloadURL}>
@@ -294,7 +294,7 @@ export default function Home() {
             <h2>SEE THE LOAD.<br />CONNECT THE WORK.</h2>
           </div>
           <p className="section-note">
-            Codex quota, CPU, RAM, and disk stay visible beside quick capture tools.
+            Check Codex quota beside CPU, RAM and disk readings. Reopen within a minute and KITKAT reuses the last reading.
             Drop a PDF, Office file, EPUB, ZIP, or text document and KITKAT derives a
             fingerprinted Markdown view locally; the original stays untouched. When
             you ask Sirius to find a connection, it receives a small, exact candidate set—not your whole vault.

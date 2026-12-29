@@ -4,27 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>KITKAT Mac Health</title>
         <item>
-            <title>0.7.0</title>
-            <pubDate>Thu, 15 Oct 2026 20:22:34 +0200</pubDate>
+            <title>0.7.1</title>
+            <pubDate>Tue, 29 Dec 2026 09:54:07 +0100</pubDate>
             <link>https://tomislavrupic.github.io/kitkat-mac-health/</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# KITKAT 0.7.0
+            <description sparkle:format="markdown"><![CDATA[KITKAT keeps monitoring your Mac without scanning Codex sessions in the background.
 
-- Developer ID signed and Apple notarized.
-- Native PIX-7 storage explorer with interactive rings, largest files, folder navigation and Finder reveal.
-- Explicit, cancellable metadata scans with coverage warnings; no background disk indexing or automatic cleanup.
-- Sirius imports and vault synchronization are user-driven, without periodic polling.
-- Includes account recovery, capture and local document-conversion reliability improvements.
+- Codex usage refreshes only while the menu is open. Closing it cancels work in progress.
+- Reopening the menu within a minute reuses the last reading. Manual refresh is still available.
+- CPU, memory, thermal and disk checks continue on the usual 30-second background schedule.
 
-Build 13 · macOS 15 or later · Apple silicon
+**Build 14 · Apple silicon · macOS 15 or later**
+
+Download the DMG below, open it and drag KITKAT Mac Health into Applications. Existing users can also check for updates inside KITKAT.
 ]]></description>
-            <enclosure url="https://github.com/tomislavrupic/kitkat-mac-health/releases/download/v0.7.0/KITKAT-Mac-Health-0.7.0.dmg" length="94729134" type="application/octet-stream" sparkle:edSignature="jUCQeg6Cuppn6Vk7UUmlpKqPJ6iCfCX6GPOYrLxZ6nt3GAyM1fkH6FeQ4WRBM804OXQA5Vm/FYAoZ8omrOF9Bw=="></enclosure>
+            <enclosure url="https://github.com/tomislavrupic/kitkat-mac-health/releases/download/v0.7.1/KITKAT-Mac-Health-0.7.1.dmg" length="94723211" type="application/octet-stream" sparkle:edSignature="Dj+Ir6MJC/Ozs5dGzYox5Pd5LOp8vVql8FvV64FsNipkDEIzpO38dAU5Vcy+blWRlBagb6l1eQlpDUWrKC2IDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wQ/ojvtyLGuQw7lXvDGT89KOVLu0ZFYONbk7NrPUWnoO864cL+YkRY1VZJ4znpYxPQhFgPKypvl9yHnD86ciAw==
-length: 1815
+edSignature: FzQi4xs3dzngw9rBvqU5Oq4sM0GFTXHUBV0oe0FldspiTERk/7YT2beuD7f3pLqlkniXDv1czK7yKnlKPnkGDQ==
+length: 1860
 -->

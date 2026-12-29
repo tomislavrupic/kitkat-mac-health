@@ -10,7 +10,8 @@ test("statically exports the finished KITKAT product page", async () => {
   assert.match(html, />CLEAN</i);
   assert.match(html, />WITHOUT</i);
   assert.match(html, />REGRET\.</i);
-  assert.match(html, /releases\/download\/v0\.7\.0\/KITKAT-Mac-Health-0\.7\.0\.dmg/);
+  assert.match(html, /releases\/download\/v0\.7\.1\/KITKAT-Mac-Health-0\.7\.1\.dmg"/);
+  assert.match(html, /KITKAT-Mac-Health-0\.7\.1\.dmg\.sha256"/);
   assert.match(html, /Codex usage/i);
   assert.match(html, /Sirius/i);
   assert.match(html, /encrypted sync/i);
@@ -71,7 +72,8 @@ test("preserves the signed updater feed byte-for-byte in the static export", asy
   const source = await readFile(new URL("../public/appcast.xml", import.meta.url));
   const exported = await readFile(new URL("../out/appcast.xml", import.meta.url));
   assert.deepEqual(exported, source);
-  assert.match(source.toString(), /<sparkle:shortVersionString>0\.7\.0<\/sparkle:shortVersionString>/);
+  assert.match(source.toString(), /<sparkle:shortVersionString>0\.7\.1<\/sparkle:shortVersionString>/);
+  assert.match(source.toString(), /<sparkle:version>14<\/sparkle:version>/);
   assert.match(source.toString(), /sparkle-signatures:/);
 });
 
